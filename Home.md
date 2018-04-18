@@ -7,6 +7,7 @@ This lab was designed to help application programmers access an IMS database thr
 ## Potential Future Changes
 * Application
   * Add exercises for JMP application deployment
+  * Add exercises for JEE application (Liberty) deployment
 * Backend
   * Modify the lab to run against a public IBM Z demo system such as zserveros
   * Modify the lab to run against a cloud provisioned zPDT
