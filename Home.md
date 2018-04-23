@@ -18,4 +18,5 @@ This lab was designed to help application programmers access an IMS database thr
 * Additional projects
   * A Java-COBOL language interoperability lab
   * A Java-PL/I language interoperability lab
-  * A Java DL/I programming lab
+  * A more advance JDBC lab
+    * Mapping, Variable Length Segments, Custom Type Converters
